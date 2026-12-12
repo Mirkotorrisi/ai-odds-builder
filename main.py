@@ -9,7 +9,6 @@ app = FastAPI(
     title="Ai Odds Builder API", 
     description="API for managing odds prediction. It returns predicted Serie A odds", 
     version="1.0.0",
-    port=os.getenv("PORT", "8000")
 )
 
 # Include the get_odds router
